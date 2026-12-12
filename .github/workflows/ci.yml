@@ -3,7 +3,7 @@ name: ci
 on:
   push:
     branches:
-      - 'main'
+      - 'master'
   pull_request:
 
 jobs:
@@ -37,6 +37,6 @@ jobs:
 
   release:
     needs: test
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     uses: upfluence/actions/.github/workflows/lib-any-release.yml@master
     secrets: inherit
